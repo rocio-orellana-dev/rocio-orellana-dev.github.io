@@ -1,0 +1,10 @@
+Tipografías incluidas en este sitio (archivos WOFF2 de la carpeta fonts/, subconjunto latino)
+
+- Archivo (variable, eje de ancho)  · SIL Open Font License 1.1 · LICENSE-Archivo.txt
+- Newsreader (normal y cursiva)      · SIL Open Font License 1.1 · LICENSE-Newsreader.txt
+- JetBrains Mono (400 y 500)         · SIL Open Font License 1.1 · LICENSE-JetBrainsMono.txt
+
+Los archivos se obtuvieron de los paquetes Fontsource de cada familia. Se generaron subconjuntos (menos caracteres y,
+en Newsreader, un único tamaño óptico) sin cambiar el diseño de las letras ni su nombre. La licencia OFL permite
+usarlas, modificarlas y redistribuirlas con el sitio, siempre que el texto de la licencia las acompañe: por eso esta
+carpeta forma parte de lo que se publica. No la borres al subir el sitio.
